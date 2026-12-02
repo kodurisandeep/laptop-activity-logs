@@ -72848,5 +72848,99 @@
                 6
             ]
         ]
+    },
+    {
+        "date": "2026-12-01",
+        "cpu_percent": 26.5,
+        "memory_percent": 47.9,
+        "disk_usage_percent": 71.3,
+        "boot_time": "2026-11-11T22:50:58.915610",
+        "process_count": 242,
+        "top_cpu_processes": [
+            {
+                "name": "System Idle Process",
+                "memory_percent": 5.021948425594059e-05,
+                "cpu_percent": 0.0,
+                "pid": 0
+            },
+            {
+                "name": "System",
+                "memory_percent": 0.04301298826521312,
+                "cpu_percent": 0.0,
+                "pid": 4
+            },
+            {
+                "name": "",
+                "memory_percent": 0.4272422623074146,
+                "cpu_percent": 0.0,
+                "pid": 236
+            },
+            {
+                "name": "Registry",
+                "memory_percent": 0.31040663218596876,
+                "cpu_percent": 0.0,
+                "pid": 280
+            },
+            {
+                "name": "svchost.exe",
+                "memory_percent": 0.15143685477378882,
+                "cpu_percent": 0.0,
+                "pid": 784
+            }
+        ],
+        "top_memory_processes": [
+            {
+                "name": "msedge.exe",
+                "memory_percent": 2.818191907732746,
+                "cpu_percent": 0.0,
+                "pid": 19404
+            },
+            {
+                "name": "MemCompression",
+                "memory_percent": 2.6925929776086384,
+                "cpu_percent": 0.0,
+                "pid": 4292
+            },
+            {
+                "name": "msedge.exe",
+                "memory_percent": 2.4662788718092425,
+                "cpu_percent": 0.0,
+                "pid": 27712
+            },
+            {
+                "name": "msedge.exe",
+                "memory_percent": 2.3720671193450977,
+                "cpu_percent": 0.0,
+                "pid": 7732
+            },
+            {
+                "name": "explorer.exe",
+                "memory_percent": 2.04036742583461,
+                "cpu_percent": 0.0,
+                "pid": 30284
+            }
+        ],
+        "most_common_apps": [
+            [
+                "svchost.exe",
+                93
+            ],
+            [
+                "msedge.exe",
+                12
+            ],
+            [
+                "copilotapp.exe",
+                9
+            ],
+            [
+                "SearchFilterHost.exe",
+                6
+            ],
+            [
+                "RuntimeBroker.exe",
+                6
+            ]
+        ]
     }
 ]
