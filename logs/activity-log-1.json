@@ -75574,5 +75574,99 @@
                 6
             ]
         ]
+    },
+    {
+        "date": "2026-12-03",
+        "cpu_percent": 8.9,
+        "memory_percent": 42.8,
+        "disk_usage_percent": 71.3,
+        "boot_time": "2026-11-11T22:51:01.057867",
+        "process_count": 214,
+        "top_cpu_processes": [
+            {
+                "pid": 0,
+                "name": "System Idle Process",
+                "memory_percent": 5.021948425594059e-05,
+                "cpu_percent": 0.0
+            },
+            {
+                "pid": 4,
+                "name": "System",
+                "memory_percent": 0.06824827910382326,
+                "cpu_percent": 0.0
+            },
+            {
+                "pid": 236,
+                "name": "",
+                "memory_percent": 0.4272422623074146,
+                "cpu_percent": 0.0
+            },
+            {
+                "pid": 280,
+                "name": "Registry",
+                "memory_percent": 0.12040121350361756,
+                "cpu_percent": 0.0
+            },
+            {
+                "pid": 448,
+                "name": "LSB.exe",
+                "memory_percent": 0.005624582236665346,
+                "cpu_percent": 0.0
+            }
+        ],
+        "top_memory_processes": [
+            {
+                "pid": 4292,
+                "name": "MemCompression",
+                "memory_percent": 2.2538504534066135,
+                "cpu_percent": 0.0
+            },
+            {
+                "pid": 18372,
+                "name": "explorer.exe",
+                "memory_percent": 2.1621496751552662,
+                "cpu_percent": 0.0
+            },
+            {
+                "pid": 5220,
+                "name": "MsMpEng.exe",
+                "memory_percent": 1.9709892083350282,
+                "cpu_percent": 0.0
+            },
+            {
+                "pid": 23892,
+                "name": "msedge.exe",
+                "memory_percent": 1.301739251398236,
+                "cpu_percent": 0.0
+            },
+            {
+                "pid": 32376,
+                "name": "PhoneExperienceHost.exe",
+                "memory_percent": 0.9634105859659643,
+                "cpu_percent": 0.0
+            }
+        ],
+        "most_common_apps": [
+            [
+                "svchost.exe",
+                85
+            ],
+            [
+                "copilotapp.exe",
+                9
+            ],
+            [
+                "msedge.exe",
+                7
+            ],
+            [
+                "SearchFilterHost.exe",
+                6
+            ],
+            [
+                "msedgewebview2.exe",
+                6
+            ]
+        ]
     }
 ]
