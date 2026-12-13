@@ -83000,5 +83000,99 @@
                 6
             ]
         ]
+    },
+    {
+        "date": "2026-12-12",
+        "cpu_percent": 12.9,
+        "memory_percent": 48.0,
+        "disk_usage_percent": 72.1,
+        "boot_time": "2026-12-12T14:13:44.788169",
+        "process_count": 224,
+        "top_cpu_processes": [
+            {
+                "pid": 0,
+                "cpu_percent": 0.0,
+                "name": "System Idle Process",
+                "memory_percent": 5.021948425594059e-05
+            },
+            {
+                "pid": 4,
+                "cpu_percent": 0.0,
+                "name": "System",
+                "memory_percent": 0.1187690802652995
+            },
+            {
+                "pid": 236,
+                "cpu_percent": 0.0,
+                "name": "",
+                "memory_percent": 0.43163646717980936
+            },
+            {
+                "pid": 280,
+                "cpu_percent": 0.0,
+                "name": "Registry",
+                "memory_percent": 0.39969687519303115
+            },
+            {
+                "pid": 448,
+                "cpu_percent": 0.0,
+                "name": "atieclxx.exe",
+                "memory_percent": 0.13084686622885322
+            }
+        ],
+        "top_memory_processes": [
+            {
+                "pid": 22628,
+                "cpu_percent": 0.0,
+                "name": "svchost.exe",
+                "memory_percent": 2.897588912341388
+            },
+            {
+                "pid": 4412,
+                "cpu_percent": 0.0,
+                "name": "MemCompression",
+                "memory_percent": 2.549040581863032
+            },
+            {
+                "pid": 5400,
+                "cpu_percent": 0.0,
+                "name": "MsMpEng.exe",
+                "memory_percent": 2.349995656014612
+            },
+            {
+                "pid": 2180,
+                "cpu_percent": 0.0,
+                "name": "explorer.exe",
+                "memory_percent": 2.2392868029723907
+            },
+            {
+                "pid": 20916,
+                "cpu_percent": 0.0,
+                "name": "mscorsvw.exe",
+                "memory_percent": 1.4197048199154405
+            }
+        ],
+        "most_common_apps": [
+            [
+                "svchost.exe",
+                82
+            ],
+            [
+                "copilotapp.exe",
+                9
+            ],
+            [
+                "conhost.exe",
+                7
+            ],
+            [
+                "msedge.exe",
+                7
+            ],
+            [
+                "msedgewebview2.exe",
+                6
+            ]
+        ]
     }
 ]
